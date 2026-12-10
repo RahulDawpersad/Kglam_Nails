@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Kglam Nails | Gelx, Gel Overlay & Nail Art</title>
+    <meta name="claude:search"
+        content="Elegant mobile-friendly website for Kglam Nails, a nail studio offering Gelx and gel overlay for hands and feet plus nail art. Visitors browse a menu-style price list, build an estimate, browse a polaroid-style photo wall, open an animated full-screen menu on phones with a lightbox and book on WhatsApp. Blush, gold and plum look, like a luxury salon menu.">
+    <meta name="description"
+        content="Kglam Nails: Gelx and gel overlay for hands and feet, plus nail art. Look good, feel good, slay always. Book on WhatsApp.">
+    <meta name="theme-color" content="#fbf1ec">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Jost:wght@400;500&display=swap"
+        rel="stylesheet">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"NailSalon","name":"Kglam Nails","telephone":"+27622689542","slogan":"Look good. Feel good. Slay always."}</script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="top">
+        <div class="wrap">
+            <a class="logo" href="#top" aria-label="Kglam Nails home"><b>Kglam</b><span>Nails</span></a>
+            <nav aria-label="Main"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a>
+            </nav>
+            <div class="tools"><a class="btn gold" href="https://wa.me/27622689542" target="_blank"
+                    rel="noopener">Book</a><button class="ic" id="theme"
+                    aria-label="Switch light or dark theme">◐</button><button class="burger" id="burger"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button></div>
+        </div>
+    </header>
+
+    <div class="drawer" id="drawer" inert>
+        <div class="in">
+            <span class="sc fx">Kglam Nails</span>
+            <nav aria-label="Mobile">
+                <a class="fx" style="--i:1" href="#menu">Menu</a>
+                <a class="fx" style="--i:2" href="#gallery">Gallery</a>
+                <a class="fx" style="--i:3" href="#booking">Booking</a>
+            </nav>
+            <div class="btns fx" style="--i:4"><a class="btn gold" href="https://wa.me/27622689542" target="_blank"
+                    rel="noopener">WhatsApp · 062 268 9542</a><a class="btn" href="tel:+27623705260">Call · 062 370
+                    5260</a></div>
+        </div>
+    </div>
+
+    <main id="top">
+        <div class="wrap hero">
+            <div>
+                <p class="eyebrow">Gelx · Gel overlay · Nail art</p>
+                <h1 class="brand"><span class="s">Kglam</span><span class="n">Nails</span></h1>
+                <p class="lead">Look good. Feel good. Slay always.</p>
+                <div class="btns"><a class="btn gold" href="#menu">See the menu</a><a class="btn"
+                        href="https://wa.me/27622689542" target="_blank" rel="noopener">WhatsApp us</a></div>
+            </div>
+            <div class="duo">
+                <figure class="d1"><img src="images/hands.jpg"
+                        alt="Long coffin nails with white French tips, pearls and a gold bow charm"
+                        onerror="this.parentNode.remove()"></figure>
+                <figure class="d2"><img src="images/feet.jpg" alt="Pedicure with white French tips and a gold anklet"
+                        onerror="this.parentNode.remove()"></figure>
+                <p class="tag">♥ 2 nail art free with Gelx hands &amp; feet</p>
+            </div>
+        </div>
+
+        <div class="ribbon" aria-hidden="true">
+            <div>
+                <span>Look good<i>♥</i>Feel good<i>♥</i>Slay always<i>♥</i>Look good<i>♥</i>Feel good<i>♥</i>Slay
+                    always<i>♥</i></span><span>Look good<i>♥</i>Feel good<i>♥</i>Slay always<i>♥</i>Look
+                    good<i>♥</i>Feel good<i>♥</i>Slay always<i>♥</i></span>
+            </div>
+        </div>
+
+        <section id="menu">
+            <div class="wrap">
+                <span class="sc rv">Our</span>
+                <h2 class="rv">The Menu</h2>
+                <p class="sub rv">Tap any service to add it to your booking. Your estimate appears at the bottom of the
+                    screen.</p>
+                <noscript>
+                    <p>Please enable JavaScript, or WhatsApp us on 062 268 9542 for prices.</p>
+                </noscript>
+                <div class="panels">
+                    <div class="panel rv"><span class="sc">Gelx</span>
+                        <ul id="m-g"></ul>
+                    </div>
+                    <div class="panel rv"><span class="sc">Gel Overlay</span>
+                        <ul id="m-o"></ul>
+                    </div>
+                    <div class="panel wide rv"><span class="sc">Extras</span>
+                        <ul id="m-e"></ul>
+                        <div class="artrow"><span class="nm">Add-on nail art<small id="artnote"></small></span><span
+                                class="dots"></span><span class="pr">R5</span>
+                            <div class="stp"><button id="qm" aria-label="Fewer nail art">−</button><output id="qv"
+                                    aria-live="polite">0</output><button id="qp" aria-label="More nail art">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="wrap">
+                <span class="sc rv">Our</span>
+                <h2 class="rv">Gallery</h2>
+                <p class="sub rv">Fresh sets from the studio. Tap a photo to view it bigger.</p>
+                <div class="masonry" id="gal"></div>
+            </div>
+        </section>
+
+        <section id="booking">
+            <div class="wrap">
+                <span class="sc rv">How to</span>
+                <h2 class="rv">Book your set</h2>
+                <div class="steps">
+                    <div class="step rv">
+                        <h3>Choose</h3>
+                        <p>Pick your services from the menu and see your estimate.</p>
+                    </div>
+                    <div class="step rv">
+                        <h3>Message us</h3>
+                        <p>Send it on WhatsApp and we’ll confirm your appointment.</p>
+                    </div>
+                    <div class="step rv">
+                        <h3>Slay</h3>
+                        <p>Arrive, relax and leave glowing.</p>
+                    </div>
+                </div>
+                <ul class="policy rv">
+                    <li>Bookings are done by appointment.</li>
+                    <li>Kindly provide a 24 hour notice if you need to cancel.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span class="sc">Book your appointment now, ladies</span>
+            <div class="btns"><a class="btn gold" href="https://wa.me/27622689542" target="_blank"
+                    rel="noopener">WhatsApp · 062 268 9542</a><a class="btn" href="tel:+27623705260">Call · 062 370
+                    5260</a></div>
+            <small>© <span id="yr"></span> Kglam Nails</small>
+        </div>
+    </footer>
+
+    <div class="est" id="est" role="region" aria-label="Booking estimate">
+        <div class="t"><b id="tot">R0</b><span id="cnt"></span></div>
+        <button class="clr" id="clr">Clear</button>
+        <a class="btn" id="go" href="https://wa.me/27622689542" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+
+    <dialog id="lb" aria-label="Photo viewer"><button class="lbb lbx" id="lbx" aria-label="Close">×</button><button
+            class="lbb lbp" id="lbp" aria-label="Previous photo">‹</button><img id="lbi" alt="">
+        <p id="lbc"></p><button class="lbb lbn" id="lbn" aria-label="Next photo">›</button>
+    </dialog>
+
+    <script>
+        (() => {
+            const b = document.getElementById('burger'), d = document.getElementById('drawer'), r = document.documentElement;
+            const set = open => {
+                r.classList.toggle('nav-open', open);
+                b.setAttribute('aria-expanded', open);
+                b.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+                d.inert = !open;
+                if (open) d.querySelector('nav a').focus({ preventScroll: true });
+            };
+            b.addEventListener('click', () => set(!r.classList.contains('nav-open')));
+            d.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+            addEventListener('keydown', e => {
+                if (e.key === 'Escape' && r.classList.contains('nav-open')) { set(false); b.focus(); }
+            });
+            matchMedia('(min-width:760px)').addEventListener('change', e => { if (e.matches) set(false); });
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
